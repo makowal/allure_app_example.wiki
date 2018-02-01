@@ -9,3 +9,7 @@
 In order to start this manual, first one needs to install the framework itself - the best and simplest methodology described in step-by-step manner can be found under the following link:
 
 https://github.com/devonfw/devonfw-testing/wiki/How-to-install[Allure framework installation procedure]
+
+Installation process and the rest of this tutorial assumes that the target platform OS is **Windows 7**
+
+=== First test 
