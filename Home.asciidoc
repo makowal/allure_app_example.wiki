@@ -1,9 +1,9 @@
 == Step by step Allure-framework tutorial
 
-:Author:    AlternativeWayToSetOptional Author Name
-:Email:     <AlternativeWayToSetOptional@author.email>
-:Date:      AlternativeWayToSetOptional date
-:Revision:  AlternativeWayToSetOptional version
+:Author:    Marek Kowal
+:Email:     <marek.kowal@capgemini.com>
+:Date:      2/1/2018
+:Revision:  0.1
 
 === Prerequisities
 In order to start this manual, first one needs to install the framework itself - the best and simplest methodology described in step-by-step manner can be found under the following link:
