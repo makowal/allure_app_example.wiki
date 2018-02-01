@@ -1,2 +1,2 @@
-* [Main Page](https://github.com/makowal/allure_app_example/wiki)
-** [SubPage](https://github.com/makowal/allure_app_example/wiki/Sub1)
+* https://github.com/makowal/allure_app_example/wiki[Main Page]
+** https://github.com/makowal/allure_app_example/wiki/Sub1[SubPage]
