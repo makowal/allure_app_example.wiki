@@ -1,11 +1,11 @@
-Step by step Allure-framework tutorial
-======================================
+== Step by step Allure-framework tutorial
+
 :Author:    AlternativeWayToSetOptional Author Name
 :Email:     <AlternativeWayToSetOptional@author.email>
 :Date:      AlternativeWayToSetOptional date
 :Revision:  AlternativeWayToSetOptional version
 
-Prerequisities
-++++++++++++++
+=== Prerequisities
+In order to start this manual, first one needs to install the framework itself - the best and simplest methodology described in step-by-step manner can be found under the following link:
 
 https://github.com/devonfw/devonfw-testing/wiki/How-to-install[Allure framework installation procedure]
